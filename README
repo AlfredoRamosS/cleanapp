@@ -1,0 +1,21 @@
+CLEANAPP
+
+Aplicación de ejemplo desarrollada en Java 17 con Spring Boot, siguiendo principios de arquitectura hexagonal (puertos y adaptadores).
+
+CleanApp es un proyecto que organiza la lógica en capas bien definidas:
+Domain: Modelos de negocio y puertos de entrada/salida.
+Application: Casos de uso, como la verificación de la base de datos.
+Infrastructure: Adaptadores de persistencia, configuración y controladores REST.
+Web: Exposición de endpoints REST para interactuar con la aplicación.
+
+TECNOLOGIAS:
+Java 17
+Spring Boot
+Spring Web
+Spring Data JPA
+Maven
+
+FUNCIONES:
+
+Verificación del estado de la base de datos.
+Endpoint REST /health.
